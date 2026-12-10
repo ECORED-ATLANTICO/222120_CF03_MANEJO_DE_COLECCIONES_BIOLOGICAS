@@ -9,8 +9,8 @@
       h1 Introducción
 
     .container
-      .row.mb-lg-5.mb-4.justify-content-center.align-items-center.bg-color-0
-        .col-lg-5.col-md-8.mb-4.mb-lg-0.order-1.order-lg-2.p-0
+      .row.mb-lg-5.mb-5.justify-content-center.align-items-center.bg-color-0
+        .col-lg-5.col-md-12.mb-4.mb-lg-0.order-1.order-lg-2.p-0
           figure
             img(src="@/assets/curso/intro/img01.png", data-aos="zoom-in").mx-auto
         .col-lg-7.order-2.order-lg-1.mb-0.mb-lg-0.bg-color-0.px-5.py-4
