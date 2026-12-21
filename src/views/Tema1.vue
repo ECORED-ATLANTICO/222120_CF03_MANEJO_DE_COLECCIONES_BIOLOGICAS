@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 1
-      h1 Gestión de información de especímenes biológicos
+      h1 Preparación de condiciones para la preservación
     
     .bg-full-width.bg-fondo-00.px-5.py-4
       img(src="@/assets/curso/tema1/img01.png", alt="")
@@ -261,7 +261,7 @@
             .col-lg-auto.order-1.d-none.d-lg-flex.ps-4
               img.d-none.d-lg-flex(src="@/assets/curso/tema1/img18.svg", style="max-width: 72px;", alt="").mx-auto
             .col-lg.order-2.px-5.py-4
-              p.mb-0 La recepción de especímenes biológicos es fundamental para garantizar su adecuado manejo e ingreso a las colecciones científicas. A continuación, se presentan las etapas necesarias para verificar sus condiciones, registrar la información y asegurar su trazabilidad, conforme a los protocolos establecidos.
+              p.mb-0 La recepción de especímenes biológicos es fundamental para garantizar su adecuado manejo e ingreso a las colecciones científicas. La siguiente figura presenta las etapas necesarias para verificar sus condiciones, registrar la información y asegurar su trazabilidad, conforme a los protocolos establecidos.
 
 
     .row.justify-content-center.align-items-center.mb-5
@@ -524,7 +524,7 @@
       img(src="@/assets/curso/tema1/img40.png", alt="")
     .row.justify-content-center.align-items-center.z-2.mb-4
       .col-lg-10(data-aos="fade-right")
-        p.banner-text La conservación preventiva hace referencia a las medidas técnicas y procedimientos orientados a evitar o reducir los factores que pueden ocasionar deterioro en los especímenes biológicos, sin intervenir directamente sus estructuras. Su aplicación permite mantener condiciones adecuadas de preservación, disminuir los riesgos asociados con el ambiente y la manipulación, y proteger el valor científico del material conservado.
+        p.banner-text Hace referencia a las medidas técnicas y procedimientos orientados a evitar o reducir los factores que pueden ocasionar deterioro en los especímenes biológicos, sin intervenir directamente sus estructuras. Su aplicación permite mantener condiciones adecuadas de preservación, disminuir los riesgos asociados con el ambiente y la manipulación, y proteger el valor científico del material conservado.
 
     p.mb-5 En las colecciones biológicas, estas medidas deben adaptarse a las características de los organismos, los métodos de preservación empleados y los protocolos institucionales. Dentro de las principales medidas tenemos:
 

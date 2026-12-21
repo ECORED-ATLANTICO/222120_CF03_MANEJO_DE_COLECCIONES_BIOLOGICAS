@@ -14,7 +14,7 @@
           figure
             img(src="@/assets/curso/intro/img01.png", data-aos="zoom-in").mx-auto
         .col-lg-7.order-2.order-lg-1.mb-0.mb-lg-0.bg-color-0.px-5.py-4
-          p.mb-0 La preservación de especímenes biológicos en colecciones científicas trasciende la simple recolección y almacenamiento de organismos; constituye una disciplina técnica y rigurosa que salvaguarda la evidencia física de la biodiversidad global. Cada ejemplar albergado en un herbario, museo de historia natural o criocolección representa una cápsula del tiempo que documenta la presencia de una especie en un espacio y momento determinados.Sin embargo, desde el instante en que un organismo es removido de su entorno natural, se desencadenan procesos bioquímicos de autólisis celular y degradación bacteriana que amenazan con destruir irreversiblemente su estructura física y su potencial informativo.
+          p.mb-0 La preservación de especímenes biológicos en colecciones científicas trasciende la simple recolección y almacenamiento de organismos; constituye una disciplina técnica y rigurosa que salvaguarda la evidencia física de la biodiversidad global. Cada ejemplar albergado en un herbario, museo de historia natural o criocolección representa una cápsula del tiempo que documenta la presencia de una especie en un espacio y momento determinados. Sin embargo, desde el instante en que un organismo es removido de su entorno natural, se desencadenan procesos bioquímicos de autólisis celular y degradación bacteriana que amenazan con destruir irreversiblemente su estructura física y su potencial informativo.
 
 
   
@@ -23,7 +23,7 @@
         figure
           img(src="@/assets/curso/intro/img02.png", data-aos="zoom-in").mx-auto
       .col-lg-9.order-2.order-lg-2.mb-0.mb-lg-0
-        p.mb-3 Para contrarrestar esta degradación natural, la gestión curatorial moderna articula principios fisicoquímicos, estándares de bioseguridad y normativas legales. A través del estudio de este componente formativo, el aprendiz abordará la secuencia metodológica que transforma una muestra biológica en un espécimen científico de referencia (voucher). Esta ruta inicia con la correcta selección del método de preservación —sea en seco para estructuras queratinizadas u óseas, en fluido para órganos y organismos completos, o en ultracongelación para la conservación de ADN—, continúa con el control preventivo de los agentes ambientales y plagas mediante protocolos de cuarentena, y se consolida con el montaje artesanal, el etiquetado indeleble y la sistematización digital bajo estándares internacionales como Darwin Core.
+        p.mb-3 Para contrarrestar esta degradación natural, la gestión curatorial moderna articula principios fisicoquímicos, estándares de bioseguridad y normativas legales. A través del estudio de este componente formativo, el aprendiz abordará la secuencia metodológica que transforma una muestra biológica en un espécimen científico de referencia (#[em voucher]). Esta ruta inicia con la correcta selección del método de preservación —sea en seco para estructuras queratinizadas u óseas, en fluido para órganos y organismos completos, o en ultracongelación para la conservación de ADN—, continúa con el control preventivo de los agentes ambientales y plagas mediante protocolos de cuarentena, y se consolida con el montaje artesanal, el etiquetado indeleble y la sistematización digital bajo estándares internacionales como Darwin Core.
 
         .container
           .row.align-items-center.bg-color-02-degrade.mb-0.p-4.br-15

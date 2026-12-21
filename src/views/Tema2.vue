@@ -48,7 +48,7 @@
         figure
           img(src="@/assets/curso/tema2/img03.png", data-aos="zoom-in", alt="").mx-auto
       .col-lg-9.order-2.order-lg-1.mb-0.mb-lg-0
-        p.mb-4.mb-lg-3 La selección de materiales es una actividad técnica mediante la cual se determinan los elementos más apropiados para la preparación, manipulación y protección del material recolectado. Esta elección debe responder a las características de cada grupo biológico, el método de preservación previsto y las condiciones necesarias para mantener su integridad y valor científico.
+        p.mb-4.mb-lg-3 Es una actividad técnica mediante la cual se determinan los elementos más apropiados para la preparación, manipulación y protección del material recolectado. Esta elección debe responder a las características de cada grupo biológico, el método de preservación previsto y las condiciones necesarias para mantener su integridad y valor científico.
 
         .container
           .row.align-items-center.bg-color-02-degrade.mb-0.p-4.br-15
@@ -117,7 +117,7 @@
           .tarjeta.color-acento-botones--borde.p-4(titulo="Sílica gel").align-content-center
             p.mb-0 Material desecante que permite captar humedad en sistemas de almacenamiento o preparación compatibles, contribuyendo a proteger determinadas muestras sensibles.
 
-          .tarjeta.color-acento-botones--borde.p-4(titulo="Soluciones amortiguadoras o buffers").align-content-center
+          .tarjeta.color-acento-botones--borde.p-4(titulo="Soluciones amortiguadoras o <em>buffers</em>").align-content-center
             p.mb-0 Preparaciones que ayudan a mantener el pH dentro de un intervalo determinado, favoreciendo la estabilidad química durante procedimientos específicos.
 
           .tarjeta.color-acento-botones--borde.p-4(titulo="Materiales de filtración").align-content-center

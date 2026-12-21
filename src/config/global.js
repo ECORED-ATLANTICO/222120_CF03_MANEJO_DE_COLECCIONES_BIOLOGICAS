@@ -192,6 +192,7 @@ export default {
     },
     {
       termino: 'Darwin Core (dwc)',
+      terminoHtml: 'Darwin Core (dwc)',
       significado:
         'Estándar internacional de metadatos diseñado para facilitar la interoperabilidad, intercambio y publicación digital de información sobre biodiversidad en plataformas globales como SiB Colombia y GBIF.',
     },
@@ -218,12 +219,12 @@ export default {
     {
       termino: 'Formaldehído tamponado',
       significado:
-        'Solución acuosa de formaldehído al 10% v/v (3.7%–4.0% de formaldehído libre) neutralizada a un pH de 6.8 a 7.2 mediante sales fosfato o bórax para evitar la formación de ácido fórmico.',
+        'Solución acuosa de formaldehído al 10 % v/v (3.7 %–4.0 % de formaldehído libre) neutralizada a un pH de 6.8 a 7.2 mediante sales fosfato o bórax para evitar la formación de ácido fórmico.',
     },
     {
       termino: 'Gel de Sílice',
       significado:
-        'Polímero inorgánico poroso de alta capacidad higroscópica utilizado en gabinetes herméticos para absorber la humedad ambiental y mantener la Humedad Relativa por debajo del 50%.',
+        'Polímero inorgánico poroso de alta capacidad higroscópica utilizado en gabinetes herméticos para absorber la humedad ambiental y mantener la Humedad Relativa por debajo del 50 %.',
     },
     {
       termino: 'Holotipo',
@@ -241,9 +242,9 @@ export default {
         'Preparación estándar de mamíferos y aves donde la piel se desolla, desgrasa, cura químicamente y se rellenará formando un cilindro o huso simétrico asistido con guata y alambres inoxidables.',
     },
     {
-      termino: 'Preservación en Líquido',
+      termino: 'Preservación en líquido',
       significado:
-        'Mantenimiento a largo plazo de especímenes completos o sus partes en un fluido conservante (habitualmente etanol al 70%-90% o isopropanol al 40%-50%) tras una fijación previa.',
+        'Mantenimiento a largo plazo de especímenes completos o sus partes en un fluido conservante (habitualmente etanol al 70 %-90 % o isopropanol al 40 %-50 %) tras una fijación previa.',
     },
     {
       termino: 'Residuo patológico peligroso',
@@ -251,12 +252,12 @@ export default {
         'Desecho biológico (tejidos, vísceras, sangre) derivado del procesamiento de especímenes que representa riesgo de transmisión zoonótica o contaminación biológica, requiriendo disposición en bolsa roja.',
     },
     {
-      termino: 'Tinta China a Base de Carbón',
+      termino: 'Tinta china a base de carbón',
       significado:
         'Insumo de rotulado indeleble compuesto por partículas de carbón inerte suspendidas en agua, resistente a la luz UV, agua y solventes orgánicos como alcohol y formaldehído.',
     },
     {
-      termino: 'Transparentación y Tinción',
+      termino: 'Transparentación y tinción',
       significado:
         'Técnica histológica en la que el tejido muscular se digiere enzimáticamente con tripsina hasta volverse translúcido, mientras el hueso y el cartílago se tiñen diferencialmente con Alizarina Roja S y Azul de Alcián.',
     },
@@ -380,13 +381,28 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Paola Andrea Elejalde Vidal',
-          cargo: 'Instructora CSS',
-          centro: 'Centro de Servicios de Salud - Regional Antioquia',
+          nombre: 'Diana Zuleyi Cruz Gonzáles',
+          cargo: 'Instructora G20',
+          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
         },
         {
-          nombre: 'María Fernanda Morales Angulo',
-          cargo: 'Evaluadora instruccional',
+          nombre: 'Margarita Inés Viloria Villegas',
+          cargo: 'Profesional G04',
+          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
+        },
+        {
+          nombre: 'Jhon Cesar Neita',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Daniel Jara Hurtado',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Jair Coll Gallardo',
+          cargo: 'Evaluador Instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -395,8 +411,8 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Andrés Felipe Herrera Roldan',
-          cargo: 'Diseñador de contenidos digitales',
+          nombre: 'Carmen Alicia Martínez Torres',
+          cargo: 'Diseñadora web',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -405,14 +421,19 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Alexander Rafael Acosta Bedoya',
+          nombre: 'Pendiente',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          centro: 'Pendiente',
         },
         {
-          nombre: 'Nelson Iván Vera Briceño',
-          cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Zuleidy María Ruíz Torres',
+          cargo: 'Guionista',
+          centro: 'Pendiente',
+        },
+        {
+          nombre: 'Pendiente',
+          cargo: 'Producción audiovisual',
+          centro: 'Pendiente',
         },
       ],
     },
@@ -420,17 +441,17 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Luz Karime Amaya Cabra',
-          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
+          nombre: 'Laura Daniela Burgos Rueda',
+          cargo: 'Evaluador de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Karine Isabel Ospino Fritz',
-          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
+          cargo: 'Evaluador de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
+          nombre: 'Luz Karime Amaya Cabra',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },

@@ -261,7 +261,7 @@
       img(src="@/assets/curso/tema4/img13.png", alt="")
     .row.justify-content-center.align-items-center.z-2.mb-3
       .col-lg-10(data-aos="fade-right")
-        p.banner-text La bioseguridad reúne las medidas preventivas, prácticas de trabajo y mecanismos de control destinados a reducir la exposición a agentes biológicos y otros peligros asociados con la manipulación de muestras. Su aplicación busca proteger al personal, prevenir la contaminación del material y evitar la liberación accidental de agentes que puedan representar riesgos para las personas o el ambiente.
+        p.banner-text Reúne las medidas preventivas, prácticas de trabajo y mecanismos de control destinados a reducir la exposición a agentes biológicos y otros peligros asociados con la manipulación de muestras. Su aplicación busca proteger al personal, prevenir la contaminación del material y evitar la liberación accidental de agentes que puedan representar riesgos para las personas o el ambiente.
 
 
     .row.justify-content-center.mb-5
@@ -587,6 +587,22 @@
 
           .tarjeta(titulo="Acceso restringido")
             p.mb-0 Se aplica a los ejemplares sujetos a limitaciones legales, administrativas, científicas o de conservación que impiden su consulta ordinaria. El acceso puede depender de permisos específicos, autorizaciones institucionales o protocolos especializados. Estas restricciones buscan proteger materiales de especial importancia y garantizar que su utilización cumpla las disposiciones y responsabilidades establecidas.
+
+    .row.mb-lg-3.mb-4.justify-content-center.mt-5
+      .col-lg-10.col-md-12.mb-0.mb-lg-0
+        .container.h-100
+          .row.bg-fondo-03.br-15.p-0.h-100.justify-content-center.align-content-center
+            .col-md-8.col-lg-3.mb-2.mb-lg-0.order-2.order-lg-2.p-lg-0.p-3.d-none.d-lg-block
+              figure
+                img(src="@/assets/curso/tema2/img33.png", data-aos="fade-right", alt="").w-md-50.mx-md-auto
+            .col-lg-7.order-1.order-lg-1.p-4.p-lg-4
+              h4 ¿Sabías que?
+              p(data-aos="fade-left").mb-4 A continuación, se invita a escuchar el siguiente pódcast:
+              TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
+                texto="Cada ejemplar, una decisión: del montaje a su conservación."
+                tiempo
+                :audio="require_src('@/assets/curso/podcast/podcast2.mp3')"
+              )
 
 </template>
 
