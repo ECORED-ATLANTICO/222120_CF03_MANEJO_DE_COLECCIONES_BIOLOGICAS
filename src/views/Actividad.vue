@@ -546,7 +546,7 @@ export default {
         {
           id: 16,
           texto:
-            '¿Qué información aporta el estándar Darwin Core a la gestión de colecciones?',
+            '¿Qué información aporta el estándar <em>Darwin Core</em> a la gestión de colecciones?',
           imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
@@ -573,7 +573,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'El aprendiz comprende que Darwin Core apoya la organización y trazabilidad de la información de biodiversidad.',
+            'El aprendiz comprende que <em>Darwin Core</em> apoya la organización y trazabilidad de la información de biodiversidad.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },

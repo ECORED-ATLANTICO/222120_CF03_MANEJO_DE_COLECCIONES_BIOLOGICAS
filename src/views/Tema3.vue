@@ -276,7 +276,7 @@
       .col-lg-10(data-aos="fade-right")
         p.banner-text Las diferencias entre los organismos determinan la manera en que deben prepararse para su incorporación a las colecciones científicas. Una planta, un insecto o un vertebrado presentan estructuras y características que exigen tratamientos particulares para conservar su valor científico. Por esta razón, los procedimientos deben adaptarse a las condiciones del material recolectado y a los requerimientos de cada colección, procurando mantener los atributos necesarios para su identificación y estudio. La aplicación de técnicas apropiadas también facilita el montaje, el almacenamiento y la consulta de los ejemplares, al tiempo que reduce el riesgo de alteraciones durante su preparación.
 
-    p.mb-4 A continuación, se muestran los procedimientos de preparación más utilizados según el grupo biológico, considerando sus características y los requerimientos de conservación:
+    p.mb-4 A continuación, se describen los procedimientos de preparación más utilizados según el grupo biológico, considerando sus características y los requerimientos de conservación.
 
 
     .row.justify-content-center.align-items-center.mb-3

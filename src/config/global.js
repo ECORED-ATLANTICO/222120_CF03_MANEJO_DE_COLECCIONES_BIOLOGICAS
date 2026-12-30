@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Métodos para la preservación de especímenes',
     Description:
-      'El componente formativo aborda de manera integral los fundamentos teóricos, procedimientos físico-químicos y estándares curatoriales para la fijación, preservación (en seco, húmedo y criopreservación) y montaje de especímenes biológicos. Integra criterios de conservación preventiva, protocolos de cuarentena por congelación acelerada, control de agentes biodeteriorantes, bioseguridad en el manejo de reactivos e inocuos, rotulado en papel neutro con tinta de carbón y gestión de bases de datos estructuradas bajo el estándar Darwin Core para garantizar la trazabilidad y la integridad del patrimonio natural.',
+      'El componente formativo aborda de manera integral los fundamentos teóricos, procedimientos físico-químicos y estándares curatoriales para la fijación, preservación (en seco, húmedo y criopreservación) y montaje de especímenes biológicos. Integra criterios de conservación preventiva, protocolos de cuarentena por congelación acelerada, control de agentes biodeteriorantes, bioseguridad en el manejo de reactivos e inocuos, rotulado en papel neutro con tinta de carbón y gestión de bases de datos estructuradas bajo el estándar <em>Darwin Core</em> para garantizar la trazabilidad y la integridad del patrimonio natural.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [],
@@ -149,7 +149,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/222120_CF03_DW.pdf',
+        download: 'downloads/222120_CF03_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -170,7 +170,7 @@ export default {
         'Estructura ósea presente en el pene de diversos órdenes de mamíferos, cuya morfología constituye un carácter diagnóstico irremplazable para la identificación taxonómica a nivel de especie.',
     },
     {
-      termino: 'Bórax (Borato de Sodio)',
+      termino: 'Bórax (borato de sodio)',
       significado:
         'Sal alcalina en polvo empleada durante el desollado de mamíferos y aves para desecar la dermis, desnaturalizar enzimas lipolíticas y actuar como fungicida y repelente de plagas.',
     },
@@ -180,8 +180,8 @@ export default {
         'Conjunto de estrategias operativas y de control ambiental (temperatura, humedad relativa, radiación UV) destinadas a retardar el deterioro físico y químico de los especímenes antes de que ocurra la degradación.',
     },
     {
-      termino: 'Cross-linking (Entrecruzamiento)',
-      terminoHtml: '<em>Cross-linking</em> (Entrecruzamiento)',
+      termino: 'Cross-linking (entrecruzamiento)',
+      terminoHtml: '<em>Cross-linking</em> (entrecruzamiento)',
       significado:
         'Mecanismo químico mediante el cual el formaldehído reacciona con los grupos amino de las proteínas estructurales, creando puentes metilénicos que inmovilizan la matriz celular y detienen la autólisis.',
     },
@@ -191,8 +191,8 @@ export default {
         'Protocolo de aislamiento temporal e inspección de especímenes de nuevo ingreso o retorno de préstamo para detectar y erradicar plagas mediante congelación acelerada antes de su incorporación al depósito general.',
     },
     {
-      termino: 'Darwin Core (dwc)',
-      terminoHtml: 'Darwin Core (dwc)',
+      termino: 'Darwin Core (DwC)',
+      terminoHtml: '<em>Darwin Core</em> (DwC)',
       significado:
         'Estándar internacional de metadatos diseñado para facilitar la interoperabilidad, intercambio y publicación digital de información sobre biodiversidad en plataformas globales como SiB Colombia y GBIF.',
     },
@@ -222,9 +222,9 @@ export default {
         'Solución acuosa de formaldehído al 10 % v/v (3.7 %–4.0 % de formaldehído libre) neutralizada a un pH de 6.8 a 7.2 mediante sales fosfato o bórax para evitar la formación de ácido fórmico.',
     },
     {
-      termino: 'Gel de Sílice',
+      termino: 'Gel de sílice',
       significado:
-        'Polímero inorgánico poroso de alta capacidad higroscópica utilizado en gabinetes herméticos para absorber la humedad ambiental y mantener la Humedad Relativa por debajo del 50 %.',
+        'Polímero inorgánico poroso de alta capacidad higroscópica utilizado en gabinetes herméticos para absorber la humedad ambiental y mantener la humedad relativa por debajo del 50 %.',
     },
     {
       termino: 'Holotipo',
@@ -237,9 +237,9 @@ export default {
         'Cada uno de los especímenes adicionales de la serie tipo original utilizados y citados formalmente en la descripción original de una especie, excluyendo el holotipo.',
     },
     {
-      termino: 'Piel de Estudio (en Huso)',
+      termino: 'Piel de estudio (en huso)',
       significado:
-        'Preparación estándar de mamíferos y aves donde la piel se desolla, desgrasa, cura químicamente y se rellenará formando un cilindro o huso simétrico asistido con guata y alambres inoxidables.',
+        'Preparación estándar de mamíferos y aves donde la piel se desuella, desgrasa, cura químicamente y se rellenará formando un cilindro o huso simétrico asistido con guata y alambres inoxidables.',
     },
     {
       termino: 'Preservación en líquido',
@@ -356,7 +356,7 @@ export default {
     },
     {
       referencia:
-        'Reyes-Amaya, N., Castaño-Rivera, A., Lozano-Flores, J., Cifuentes-Acevedo, S., Reyes, A., Moreno Niño, N., Murillo, N. L., Pantoja, Y., et al. (s. f.). Protocolos para el funcionamiento y curaduría de la colección de mamíferos del Instituto de Investigación de Recursos Naturales Alexander von Humboldt (IAvH-M).',
+        'Reyes-Amaya, N., Castaño-Rivera, A., Lozano-Flores, J., Cifuentes-Acevedo, S., Reyes, A., Moreno Niño, N., Murillo, N. L., Pantoja, Y., <em>et al.</em> (s. f.). Protocolos para el funcionamiento y curaduría de la colección de mamíferos del Instituto de Investigación de Recursos Naturales Alexander von Humboldt (IAvH-M).',
       link: '',
     },
   ],
@@ -383,12 +383,12 @@ export default {
         {
           nombre: 'Diana Zuleyi Cruz Gonzáles',
           cargo: 'Instructora G20',
-          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
         },
         {
           nombre: 'Margarita Inés Viloria Villegas',
           cargo: 'Profesional G04',
-          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
         },
         {
           nombre: 'Jhon Cesar Neita',
@@ -402,7 +402,7 @@ export default {
         },
         {
           nombre: 'Jair Coll Gallardo',
-          cargo: 'Evaluador Instruccional',
+          cargo: 'Evaluador instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -412,7 +412,7 @@ export default {
       autores: [
         {
           nombre: 'Carmen Alicia Martínez Torres',
-          cargo: 'Diseñadora web',
+          cargo: 'Diseñadora de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -421,19 +421,34 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Pendiente',
-          cargo: 'Animador y productor audiovisual',
-          centro: 'Pendiente',
-        },
-        {
-          nombre: 'Zuleidy María Ruíz Torres',
+          nombre: 'Zuleidy María Ruiz Torres',
           cargo: 'Guionista',
-          centro: 'Pendiente',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
         {
-          nombre: 'Pendiente',
-          cargo: 'Producción audiovisual',
-          centro: 'Pendiente',
+          nombre: 'Juan Felipe Cuenca Chacón',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locutora',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramo',
+          cargo: 'Locutor',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'José Eduardo Solano Rivero',
+          cargo: 'Animador y productor audiovisual',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
       ],
     },
@@ -442,12 +457,12 @@ export default {
       autores: [
         {
           nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Karine Isabel Ospino Fritz',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -467,6 +482,6 @@ export default {
     imagenes:
       'Fotografías y vectores tomados de <a href="https://www.freepik.es/" target="_blank">www.freepik.es</a>, <a href="https://www.shutterstock.com/" target="_blank">www.shutterstock.com</a>, <a href="https://unsplash.com/" target="_blank">unsplash.com </a>y <a href="https://www.flaticon.com/" target="_blank">www.flaticon.com</a>',
     creativeCommons:
-      'Licencia creative commons CC BY-NC-SA<br><a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank">ver licencia</a>',
+      'Licencia <em>Creative Commons</em> CC BY-NC-SA<br><a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank">ver licencia</a>',
   },
 }
